@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Rápido - Trabalho</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; background-color: #f0f2f5; display: flex; flex-direction: column; align-items: center; padding: 20px; margin: 0; }
+        .header { text-align: center; margin-bottom: 25px; color: #1a365d; }
+        .container { width: 100%; max-width: 450px; }
+        
+        .link-card { 
+            background: white; 
+            margin-bottom: 12px; 
+            padding: 18px; 
+            border-radius: 12px; 
+            text-align: center; 
+            text-decoration: none; 
+            color: #2d3748; 
+            font-weight: 600; 
+            font-size: 16px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+            display: block; 
+            border-left: 6px solid #2b6cb0; 
+            cursor: pointer;
+            border-top: none; border-right: none; border-bottom: none;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .dropdown-content {
+            display: none;
+            background-color: #e2e8f0;
+            border-radius: 0 0 12px 12px;
+            margin-top: -12px;
+            margin-bottom: 12px;
+            padding: 10px;
+        }
+        
+        .sub-link {
+            background: #ffffff;
+            margin: 5px 0;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #4a5568;
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid #cbd5e0;
+        }
+
+        .show { display: block !important; }
+        .link-card:active, .sub-link:active { background-color: #edf2f7; transform: scale(0.98); }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>Acesso Rápido</h2>
+        <p>Links Operacionais</p>
+    </div>
+
+    <div class="container">
+        <a href="https://drive.google.com/file/d/16RFJzH5SK08Q-E551R8GWYALHkgMovge/view?usp=drivesdk" class="link-card" target="_blank">📋 10 Regras</a>
+        
+        <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=cltLuk9w6EOIp3IDEXUKEEcKBN2gpH5PqgWX1KFToEpUMkxOVlg1RzlaTjdNRUQ2RlRBRURSWkY3QyQlQCN0PWcu" class="link-card" target="_blank">✅ Boa Prática</a>
+        
+        <a href="https://technology.plateau.com/learning/user/personal/landOnPortalHome.do" class="link-card" target="_blank">🎓 Treinamentos</a>
+        
+        <a href="https://frontendbr.ternium.net/Siasso_FE/auditoria?nav=chrome" class="link-card" target="_blank">📊 Check-list Realizados</a>
+        
+        <a href="https://frontendbr.ternium.net/Seguridad/?winauth=true#no-back-button" class="link-card" target="_blank">📝 Check-list</a>
+        
+        <a href="https://frontendbr.ternium.net/Seguridad/?winauth=true#no-back-button" class="link-card" target="_blank">⚠️ Desvio / Siasso</a>
+
+        <a href="https://drive.google.com/drive/folders/1-ASoxqDWmlSoFsoV832vIcTG4aiF6mc-" class="link-card" target="_blank">🏗️ Ponte Rolante</a>
+
+        <div class="link-card" onclick="toggleFDS()" style="border-left-color: #e53e3e;">📂 FDS (Clique para ver)</div>
+        <div id="menuFDS" class="dropdown-content">
+            <a href="https://media.wd40.com.br/app/uploads/2023/12/08121105/FDS-NBR-14725-PT-WD-40-PRODUTO-MULTIUSOS-AEROSSOL-05-2024.pdf" class="sub-link" target="_blank">🛢️ WD-40</a>
+            <a href="https://drive.google.com/file/d/14k4yR1idhKJ83w_SD-uCo3l6rUlRnZig/view?usp=drivesdk" class="sub-link" target="_blank">⚡ Limpa-contato Wurth</a>
+            <a href="https://documentos-publicos.petrobras.com.br/api/fichas/fispq-arm/download?folder=&item=10650747%20RECKITT%20BENCKISER.pdf" class="sub-link" target="_blank">🧼 Veja Multiuso</a>
+            <a href="https://orbiquimica.com.br/arquivos/fispq/70_9.pdf" class="sub-link" target="_blank">🚫 Silicone</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleFDS() {
+            document.getElementById("menuFDS").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
